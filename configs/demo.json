@@ -1,0 +1,23 @@
+{
+  "name": "demo",
+  "data_root": "data",
+  "output_dir": "results/demo",
+  "ecg_lead": "MLII",
+  "noise_channel": 0,
+  "calibration_records": ["118"],
+  "test_records": ["119"],
+  "segment_start_seconds": [120, 240, 360],
+  "segment_seconds": 30,
+  "guard_seconds": 10,
+  "noise_types": ["bw", "ma", "em"],
+  "snr_levels_db": [0, 6, 12],
+  "noise_pools_seconds": {"calibration": [0, 600], "test": [900, 1500]},
+  "noise_seed": 2026,
+  "filter_order": 2,
+  "fixed_cutoffs_hz": [0.5, 40.0],
+  "bounds_hz": [[0.3, 1.5], [20.0, 100.0]],
+  "pso": {"num_particles": 20, "iterations": 19, "w": 0.5, "c1": 1.5, "c2": 1.5, "seed": 42},
+  "grid_points": 20,
+  "random_seed": 42,
+  "robustness_seeds": [0, 1, 2, 3, 4]
+}
